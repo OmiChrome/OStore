@@ -1,22 +1,22 @@
 {
   "youtube-morpheapp": {
-    "built_at": "2026-12-15T23:25:18Z",
+    "built_at": "2026-12-23T10:23:56Z",
     "config_hash": "19febee98cc2",
     "engine_commit": "f8718da7ad11190d48cbf2dbb4cf6c9477f8c34b",
     "kind": "clone",
-    "patches_tag": "v2.6.0",
-    "patches_version": "v2.6.0",
-    "release_tag": "youtube-morpheapp-v21.35.448-2.6.0-202612152325",
+    "patches_tag": "v2.7.0",
+    "patches_version": "v2.7.0",
+    "release_tag": "youtube-morpheapp-v21.35.448-2.7.0-202612231023",
     "version": "21.35.448"
   },
   "youtube-music-morpheapp": {
-    "built_at": "2026-12-15T23:25:53Z",
+    "built_at": "2026-12-23T10:24:24Z",
     "config_hash": "37eb3cc688ca",
     "engine_commit": "f8718da7ad11190d48cbf2dbb4cf6c9477f8c34b",
     "kind": "clone",
-    "patches_tag": "v2.6.0",
-    "patches_version": "v2.6.0",
-    "release_tag": "youtube-music-morpheapp-v9.35.54-2.6.0-202612152325",
+    "patches_tag": "v2.7.0",
+    "patches_version": "v2.7.0",
+    "release_tag": "youtube-music-morpheapp-v9.35.54-2.7.0-202612231024",
     "version": "9.35.54"
   }
 }
